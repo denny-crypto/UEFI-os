@@ -1,0 +1,41 @@
+[Defines]
+
+  INF_VERSION                    = 0x0001001B
+
+  BASE_NAME                      = file_explorer
+
+  FILE_GUID                      = C564B1FF-0B94-40F6-87DB-B7F06CC0547C
+
+  MODULE_TYPE                    = UEFI_APPLICATION
+
+  VERSION_STRING                 = 1.0
+
+  ENTRY_POINT                    = UefiMain
+
+
+
+[Sources]
+
+  file_explorer.c
+
+
+
+[Packages]
+
+  MdePkg/MdePkg.dec
+
+
+
+[LibraryClasses]
+
+  UefiApplicationEntryPoint
+
+  UefiLib
+
+  UefiBootServicesTableLib
+
+
+[Guids]
+
+  gEfiFileInfoGuid
+

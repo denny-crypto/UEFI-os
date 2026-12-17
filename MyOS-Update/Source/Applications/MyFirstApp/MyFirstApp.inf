@@ -1,0 +1,41 @@
+[Defines]
+
+  INF_VERSION                    = 0x0001001B
+
+  BASE_NAME                      = MyFirstApp
+
+  FILE_GUID                      = 6A87629E-C29C-4F35-8D57-02E264066992
+
+  MODULE_TYPE                    = UEFI_APPLICATION
+
+  VERSION_STRING                 = 1.0
+
+  ENTRY_POINT                    = UefiMain
+
+
+
+[Sources]
+
+  MyFirstApp.c
+
+
+
+[Packages]
+
+  MdePkg/MdePkg.dec
+
+
+
+[LibraryClasses]
+
+  UefiApplicationEntryPoint
+
+  UefiLib
+
+  UefiBootServicesTableLib
+
+
+[Guids]
+
+  gEfiFileInfoGuid
+

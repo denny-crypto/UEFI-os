@@ -1,0 +1,27 @@
+
+[Defines]
+  INF_VERSION                    = 0x0001001B
+  BASE_NAME                      = Bootloader
+  FILE_GUID                      = 7A2C9E31-4D8B-4F61-A3C7-91E5B6D20480
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 0.3
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  Bootloader.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiLib
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+  DevicePathLib
+  BaseMemoryLib
+
+[Protocols]
+  gEfiLoadedImageProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
+
+
