@@ -1,5 +1,5 @@
 # UEFI-os
-this is a simple os that runs .efi files. to change efi files or make new must have VS2026 Developer Command Prompt and do all commands thar.
+this is a simple os that runs .efi files. to change efi files or make new must have VS2026 Developer Command Prompt and do all commands thar. the edk2 folder must be cloded into the main folder with:git clone https://github.com/tianocore/edk2.git edk2. the main folder whitch is what everything shold be in should be called MyOS.
 #how to put on drive
 to put on drive just copy all of the contens of bootimage but not the dir of bootimage.
 than boot
