@@ -40,5 +40,5 @@ copy C:{other parts to path}\MyOS\edk2\Build\MyOS\DEBUG_VS2026\X64\{(name of efi
 then remake .dcf
 #remake .dcf
 run thes:
-py -3 "dcf5.py" create "C:\MyOS\DCFRoot" "C:\MyOS\BootImage\EFI\BOOT\MyOS.dcf"
-py -3 "dcf5.py" verify "C:\MyOS\BootImage\EFI\BOOT\MyOS.dcf"
+py -3 "dcf5.py" create "C:\MyOS\DCFRoot" "C:\MyOS\BootImage(copy_this_to_usb)\EFI\BOOT\MyOS.dcf"
+py -3 "dcf5.py" verify "C:\MyOS\BootImage(copy_this_to_usb)\EFI\BOOT\MyOS.dcf"
