@@ -1,0 +1,90 @@
+ apps
+
+ Timestamp is 6b23448c (Wed Dec 16 21:10:20 2026)
+
+ Preferred load address is 0000000000000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00000004H .text                   CODE
+ 0001:00000004 0000108dH .text$mn                CODE
+ 0002:00000000 00000564H .rdata                  DATA
+ 0002:00000564 00000018H .rdata$voltmd           DATA
+ 0002:0000057c 000000e8H .rdata$zzzdbg           DATA
+ 0003:00000000 00000000H .data                   DATA
+ 0003:00000000 00000028H .bss                    DATA
+ 0004:00000000 00000048H .pdata                  DATA
+ 0005:00000000 00000054H .xdata                  DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_flags              0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000000       __ImageBase                0000000000000000     <linker-defined>
+ 0001:00000000       __report_rangecheckfailure 0000000000001000     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000001       __GSHandlerCheck           0000000000001001     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000002       __security_check_cookie    0000000000001002     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000004       _ModuleEntryPoint          0000000000001004 f   UefiApplicationEntryPoint:ApplicationEntryPoint.obj
+ 0001:00000074       InternalPrint              0000000000001074 f   UefiLib:UefiLibPrint.obj
+ 0001:000000f8       Print                      00000000000010f8 f   UefiLib:UefiLibPrint.obj
+ 0001:00000128       StrnLenS                   0000000000001128 f   BaseLib:SafeString.obj
+ 0001:00000154       AsciiStrnLenS              0000000000001154 f   BaseLib:SafeString.obj
+ 0001:00000184       InternalAllocatePool       0000000000001184 f   UefiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0001:000001c4       BasePrintLibFillBuffer     00000000000011c4 f   BasePrintLib:PrintLibInternal.obj
+ 0001:000001f8       BasePrintLibSPrintMarker   00000000000011f8 f   BasePrintLib:PrintLibInternal.obj
+ 0001:0000106c       BasePrintLibSPrint         000000000000206c f   BasePrintLib:PrintLibInternal.obj
+ 0002:00000000       ??_C@_1CE@CIFHBIMM@?$AAH?$AAe?$AAl?$AAl?$AAo?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAM?$AAy?$AAO?$AAS?$AA?$CB@ 0000000000003000     apps:Hello.obj
+ 0002:00000030       ??_C@_1EK@BJOKOHEB@?$AAB?$AAu?$AAi?$AAl?$AAt?$AA?5?$AAd?$AAi?$AAr?$AAe?$AAc?$AAt?$AAl?$AAy?$AA?5?$AAf@ 0000000000003030     apps:Hello.obj
+ 0002:00000080       ??_C@_1DG@JNGJKODD@?$AA?6?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAa?$AAn?$AAy?$AA?5?$AAk?$AAe?$AAy?$AA?5?$AAt@ 0000000000003080     apps:Hello.obj
+ 0002:000000b8       ??_C@_0O@MLOLIMFM@?$DMnull?5string?$DO@ 00000000000030b8     BasePrintLib:PrintLibInternal.obj
+ 0002:000000c8       ??_C@_0M@BJJDNPHK@?$DMnull?5guid?$DO@ 00000000000030c8     BasePrintLib:PrintLibInternal.obj
+ 0002:000000d8       ??_C@_0DB@PMLHLBMO@?$CF08x?9?$CF04x?9?$CF04x?9?$CF02x?$CF02x?9?$CF02x?$CF02x@ 00000000000030d8     BasePrintLib:PrintLibInternal.obj
+ 0002:00000110       ??_C@_0M@LHGBCIKM@?$DMnull?5time?$DO@ 0000000000003110     BasePrintLib:PrintLibInternal.obj
+ 0002:00000120       ??_C@_0BK@FCPKCIDD@?$CF02d?1?$CF02d?1?$CF04d?5?5?$CF02d?3?$CF02d@ 0000000000003120     BasePrintLib:PrintLibInternal.obj
+ 0002:0000013c       ??_C@_04JIMNDDED@?$CF08X@  000000000000313c     BasePrintLib:PrintLibInternal.obj
+ 0002:00000144       ??_C@_02PCIJFNDE@?$AN?6@   0000000000003144     BasePrintLib:PrintLibInternal.obj
+ 0002:00000148       ??_C@_01LIIJDEN@?$AN@      0000000000003148     BasePrintLib:PrintLibInternal.obj
+ 0002:00000150       mWarningString             0000000000003150     BasePrintLib:PrintLibInternal.obj
+ 0002:00000220       mErrorString               0000000000003220     BasePrintLib:PrintLibInternal.obj
+ 0002:00000500       mHexStr                    0000000000003500     BasePrintLib:PrintLibInternal.obj
+ 0002:00000564       __volatile_metadata        0000000000003564     <linker-defined>
+ 0003:00000000       gST                        0000000000004000     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0003:00000008       gImageHandle               0000000000004008     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0003:00000010       gBS                        0000000000004010     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0003:00000018       gRT                        0000000000004018     UefiRuntimeServicesTableLib:UefiRuntimeServicesTableLib.obj
+ 0003:00000020       __security_cookie          0000000000004020     StackCheckLibNull:StackCheckLibNullMsvc.obj
+
+ entry point at        0001:00000004
+
+ Static symbols
+
+ 0005:00000000       $unwind$_ModuleEntryPoint  0000000000006000     UefiApplicationEntryPoint:ApplicationEntryPoint.obj
+ 0005:00000008       $unwind$InternalPrint      0000000000006008     UefiLib:UefiLibPrint.obj
+ 0005:00000018       $unwind$Print              0000000000006018     UefiLib:UefiLibPrint.obj
+ 0005:00000020       $unwind$InternalAllocatePool 0000000000006020     UefiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0005:00000028       $unwind$BasePrintLibSPrintMarker 0000000000006028     BasePrintLib:PrintLibInternal.obj
+ 0005:0000004c       $unwind$BasePrintLibSPrint 000000000000604c     BasePrintLib:PrintLibInternal.obj

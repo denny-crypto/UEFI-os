@@ -1,0 +1,228 @@
+ apps.dll
+
+ Timestamp is 6b23448c (Wed Dec 16 21:10:20 2026)
+
+ Preferred load address is 0000000000000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00000b04H .text                   CODE
+ 0001:00000b04 00001094H .text$mn                CODE
+ 0002:00000000 0000056cH .rdata                  DATA
+ 0002:0000056c 00000018H .rdata$voltmd           DATA
+ 0002:00000584 000000fcH .rdata$zzzdbg           DATA
+ 0003:00000000 00000010H .data                   DATA
+ 0003:00000010 00000028H .bss                    DATA
+ 0004:00000000 00000048H .pdata                  DATA
+ 0005:00000000 00000054H .xdata                  DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_flags              0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000000       __ImageBase                0000000000000000     <linker-defined>
+ 0001:00000000       InternalX86WriteFsBase     0000000000001000     BaseLib:WriteFsBase.obj
+ 0001:00000010       InternalX86ReadFsBase      0000000000001010     BaseLib:ReadFsBase.obj
+ 0001:00000020       AsmVmgExitSvsm             0000000000001020     BaseLib:VmgExitSvsm.obj
+ 0001:00000080       AsmVmgExit                 0000000000001080     BaseLib:VmgExit.obj
+ 0001:00000090       AsmXSetBv                  0000000000001090     BaseLib:XSetBv.obj
+ 0001:000000a0       AsmXGetBv                  00000000000010a0     BaseLib:XGetBv.obj
+ 0001:000000b0       AsmRmpAdjust               00000000000010b0     BaseLib:RmpAdjust.obj
+ 0001:000000c0       InternalX86RdRand16        00000000000010c0     BaseLib:RdRand.obj
+ 0001:000000d2       InternalX86RdRand32        00000000000010d2     BaseLib:RdRand.obj
+ 0001:000000e3       InternalX86RdRand64        00000000000010e3     BaseLib:RdRand.obj
+ 0001:00000100       AsmPvalidate               0000000000001100     BaseLib:Pvalidate.obj
+ 0001:00000120       InternalX86DisablePaging64 0000000000001120     BaseLib:DisablePaging64.obj
+ 0001:00000190       EnableDisableInterrupts    0000000000001190     BaseLib:EnableDisableInterrupts.obj
+ 0001:000001a0       TdVmCall                   00000000000011a0     BaseLib:TdVmcall.obj
+ 0001:00000220       TdCall                     0000000000001220     BaseLib:TdCall.obj
+ 0001:00000280       AsmReadEflags              0000000000001280     BaseLib:ReadEflags.obj
+ 0001:00000290       AsmReadCr0                 0000000000001290     BaseLib:ReadCr0.obj
+ 0001:000002a0       AsmReadCr2                 00000000000012a0     BaseLib:ReadCr2.obj
+ 0001:000002b0       AsmReadCr3                 00000000000012b0     BaseLib:ReadCr3.obj
+ 0001:000002c0       AsmReadCr4                 00000000000012c0     BaseLib:ReadCr4.obj
+ 0001:000002d0       AsmWriteCr0                00000000000012d0     BaseLib:WriteCr0.obj
+ 0001:000002e0       AsmWriteCr2                00000000000012e0     BaseLib:WriteCr2.obj
+ 0001:000002f0       AsmWriteCr3                00000000000012f0     BaseLib:WriteCr3.obj
+ 0001:00000300       AsmWriteCr4                0000000000001300     BaseLib:WriteCr4.obj
+ 0001:00000310       AsmReadDr0                 0000000000001310     BaseLib:ReadDr0.obj
+ 0001:00000320       AsmReadDr1                 0000000000001320     BaseLib:ReadDr1.obj
+ 0001:00000330       AsmReadDr2                 0000000000001330     BaseLib:ReadDr2.obj
+ 0001:00000340       AsmReadDr3                 0000000000001340     BaseLib:ReadDr3.obj
+ 0001:00000350       AsmReadDr4                 0000000000001350     BaseLib:ReadDr4.obj
+ 0001:00000360       AsmReadDr5                 0000000000001360     BaseLib:ReadDr5.obj
+ 0001:00000370       AsmReadDr6                 0000000000001370     BaseLib:ReadDr6.obj
+ 0001:00000380       AsmReadDr7                 0000000000001380     BaseLib:ReadDr7.obj
+ 0001:00000390       AsmWriteDr0                0000000000001390     BaseLib:WriteDr0.obj
+ 0001:000003a0       AsmWriteDr1                00000000000013a0     BaseLib:WriteDr1.obj
+ 0001:000003b0       AsmWriteDr2                00000000000013b0     BaseLib:WriteDr2.obj
+ 0001:000003c0       AsmWriteDr3                00000000000013c0     BaseLib:WriteDr3.obj
+ 0001:000003d0       AsmWriteDr4                00000000000013d0     BaseLib:WriteDr4.obj
+ 0001:000003e0       AsmWriteDr5                00000000000013e0     BaseLib:WriteDr5.obj
+ 0001:000003f0       AsmWriteDr6                00000000000013f0     BaseLib:WriteDr6.obj
+ 0001:00000400       AsmWriteDr7                0000000000001400     BaseLib:WriteDr7.obj
+ 0001:00000410       AsmReadCs                  0000000000001410     BaseLib:ReadCs.obj
+ 0001:00000420       AsmReadDs                  0000000000001420     BaseLib:ReadDs.obj
+ 0001:00000430       AsmReadEs                  0000000000001430     BaseLib:ReadEs.obj
+ 0001:00000440       AsmReadFs                  0000000000001440     BaseLib:ReadFs.obj
+ 0001:00000450       AsmReadGs                  0000000000001450     BaseLib:ReadGs.obj
+ 0001:00000460       AsmReadSs                  0000000000001460     BaseLib:ReadSs.obj
+ 0001:00000470       AsmReadTr                  0000000000001470     BaseLib:ReadTr.obj
+ 0001:00000480       InternalX86ReadGdtr        0000000000001480     BaseLib:ReadGdtr.obj
+ 0001:00000490       InternalX86WriteGdtr       0000000000001490     BaseLib:WriteGdtr.obj
+ 0001:000004a0       InternalX86ReadIdtr        00000000000014a0     BaseLib:ReadIdtr.obj
+ 0001:000004b0       InternalX86WriteIdtr       00000000000014b0     BaseLib:WriteIdtr.obj
+ 0001:000004c0       AsmReadLdtr                00000000000014c0     BaseLib:ReadLdtr.obj
+ 0001:000004d0       AsmWriteLdtr               00000000000014d0     BaseLib:WriteLdtr.obj
+ 0001:000004e0       InternalX86FxSave          00000000000014e0     BaseLib:FxSave.obj
+ 0001:000004f0       InternalX86FxRestore       00000000000014f0     BaseLib:FxRestore.obj
+ 0001:00000500       AsmReadMm0                 0000000000001500     BaseLib:ReadMm0.obj
+ 0001:00000510       AsmReadMm1                 0000000000001510     BaseLib:ReadMm1.obj
+ 0001:00000520       AsmReadMm2                 0000000000001520     BaseLib:ReadMm2.obj
+ 0001:00000530       AsmReadMm3                 0000000000001530     BaseLib:ReadMm3.obj
+ 0001:00000540       AsmReadMm4                 0000000000001540     BaseLib:ReadMm4.obj
+ 0001:00000550       AsmReadMm5                 0000000000001550     BaseLib:ReadMm5.obj
+ 0001:00000560       AsmReadMm6                 0000000000001560     BaseLib:ReadMm6.obj
+ 0001:00000570       AsmReadMm7                 0000000000001570     BaseLib:ReadMm7.obj
+ 0001:00000580       AsmWriteMm0                0000000000001580     BaseLib:WriteMm0.obj
+ 0001:00000590       AsmWriteMm1                0000000000001590     BaseLib:WriteMm1.obj
+ 0001:000005a0       AsmWriteMm2                00000000000015a0     BaseLib:WriteMm2.obj
+ 0001:000005b0       AsmWriteMm3                00000000000015b0     BaseLib:WriteMm3.obj
+ 0001:000005c0       AsmWriteMm4                00000000000015c0     BaseLib:WriteMm4.obj
+ 0001:000005d0       AsmWriteMm5                00000000000015d0     BaseLib:WriteMm5.obj
+ 0001:000005e0       AsmWriteMm6                00000000000015e0     BaseLib:WriteMm6.obj
+ 0001:000005f0       AsmWriteMm7                00000000000015f0     BaseLib:WriteMm7.obj
+ 0001:00000600       AsmReadTsc                 0000000000001600     BaseLib:ReadTsc.obj
+ 0001:00000610       AsmReadPmc                 0000000000001610     BaseLib:ReadPmc.obj
+ 0001:00000620       AsmMonitor                 0000000000001620     BaseLib:Monitor.obj
+ 0001:00000630       AsmMwait                   0000000000001630     BaseLib:Mwait.obj
+ 0001:00000640       AsmWbinvd                  0000000000001640     BaseLib:Wbinvd.obj
+ 0001:00000650       AsmInvd                    0000000000001650     BaseLib:Invd.obj
+ 0001:00000660       AsmFlushCacheLine          0000000000001660     BaseLib:FlushCacheLine.obj
+ 0001:00000670       EnableInterrupts           0000000000001670     BaseLib:EnableInterrupts.obj
+ 0001:00000680       DisableInterrupts          0000000000001680     BaseLib:DisableInterrupts.obj
+ 0001:00000690       CpuPause                   0000000000001690     BaseLib:CpuPause.obj
+ 0001:000006a0       AsmLfence                  00000000000016a0     BaseLib:Lfence.obj
+ 0001:000006b0       AsmWriteTr                 00000000000016b0     BaseLib:WriteTr.obj
+ 0001:000006c0       AsmDisableCache            00000000000016c0     BaseLib:DisableCache.obj
+ 0001:000006e0       AsmEnableCache             00000000000016e0     BaseLib:EnableCache.obj
+ 0001:00000700       InternalSwitchStack        0000000000001700     BaseLib:SwitchStack.obj
+ 0001:00000710       SetJump                    0000000000001710     BaseLib:SetJump.obj
+ 0001:000007e0       InternalLongJump           00000000000017e0     BaseLib:LongJump.obj
+ 0001:00000890       AsmCpuid                   0000000000001890     BaseLib:CpuId.obj
+ 0001:000008c0       AsmCpuidEx                 00000000000018c0     BaseLib:CpuIdEx.obj
+ 0001:000008f0       m16Start                   00000000000018f0     BaseLib:Thunk16.obj
+ 0001:00000a20       InternalAsmThunk16         0000000000001a20     BaseLib:Thunk16.obj
+ 0001:00000b00       __report_rangecheckfailure 0000000000001b00     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000b01       __GSHandlerCheck           0000000000001b01     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000b02       __security_check_cookie    0000000000001b02     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000b04       StrnLenS                   0000000000001b04 f   BaseLib:SafeString.obj
+ 0001:00000b30       AsciiStrnLenS              0000000000001b30 f   BaseLib:SafeString.obj
+ 0001:00000b60       InternalAssertJumpBuffer   0000000000001b60 f   BaseLib:SetJump.obj
+ 0001:00000b64       InternalAllocatePool       0000000000001b64 f   UefiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0001:00000ba4       BasePrintLibFillBuffer     0000000000001ba4 f   BasePrintLib:PrintLibInternal.obj
+ 0001:00000bd8       BasePrintLibSPrintMarker   0000000000001bd8 f   BasePrintLib:PrintLibInternal.obj
+ 0001:00001a4c       BasePrintLibSPrint         0000000000002a4c f   BasePrintLib:PrintLibInternal.obj
+ 0001:00001a74       _ModuleEntryPoint          0000000000002a74 f   UefiApplicationEntryPoint:ApplicationEntryPoint.obj
+ 0001:00001ae4       InternalPrint              0000000000002ae4 f   UefiLib:UefiLibPrint.obj
+ 0001:00001b68       Print                      0000000000002b68 f   UefiLib:UefiLibPrint.obj
+ 0002:00000000       ??_C@_0O@MLOLIMFM@?$DMnull?5string?$DO@ 0000000000003000     BasePrintLib:PrintLibInternal.obj
+ 0002:00000010       ??_C@_0M@BJJDNPHK@?$DMnull?5guid?$DO@ 0000000000003010     BasePrintLib:PrintLibInternal.obj
+ 0002:00000020       ??_C@_0DB@PMLHLBMO@?$CF08x?9?$CF04x?9?$CF04x?9?$CF02x?$CF02x?9?$CF02x?$CF02x@ 0000000000003020     BasePrintLib:PrintLibInternal.obj
+ 0002:00000058       ??_C@_0M@LHGBCIKM@?$DMnull?5time?$DO@ 0000000000003058     BasePrintLib:PrintLibInternal.obj
+ 0002:00000068       ??_C@_0BK@FCPKCIDD@?$CF02d?1?$CF02d?1?$CF04d?5?5?$CF02d?3?$CF02d@ 0000000000003068     BasePrintLib:PrintLibInternal.obj
+ 0002:00000084       ??_C@_04JIMNDDED@?$CF08X@  0000000000003084     BasePrintLib:PrintLibInternal.obj
+ 0002:0000008c       ??_C@_02PCIJFNDE@?$AN?6@   000000000000308c     BasePrintLib:PrintLibInternal.obj
+ 0002:00000090       ??_C@_01LIIJDEN@?$AN@      0000000000003090     BasePrintLib:PrintLibInternal.obj
+ 0002:000000a0       mWarningString             00000000000030a0     BasePrintLib:PrintLibInternal.obj
+ 0002:00000170       mErrorString               0000000000003170     BasePrintLib:PrintLibInternal.obj
+ 0002:00000450       mHexStr                    0000000000003450     BasePrintLib:PrintLibInternal.obj
+ 0002:00000460       ??_C@_1CE@CIFHBIMM@?$AAH?$AAe?$AAl?$AAl?$AAo?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAM?$AAy?$AAO?$AAS?$AA?$CB@ 0000000000003460     apps:Hello.obj
+ 0002:00000490       ??_C@_1EK@BJOKOHEB@?$AAB?$AAu?$AAi?$AAl?$AAt?$AA?5?$AAd?$AAi?$AAr?$AAe?$AAc?$AAt?$AAl?$AAy?$AA?5?$AAf@ 0000000000003490     apps:Hello.obj
+ 0002:000004e0       ??_C@_1DG@JNGJKODD@?$AA?6?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAa?$AAn?$AAy?$AA?5?$AAk?$AAe?$AAy?$AA?5?$AAt@ 00000000000034e0     apps:Hello.obj
+ 0002:0000056c       __volatile_metadata        000000000000356c     <linker-defined>
+ 0003:00000000       m16Size                    0000000000004000     BaseLib:Thunk16.obj
+ 0003:00000002       mThunk16Attr               0000000000004002     BaseLib:Thunk16.obj
+ 0003:00000004       m16Gdt                     0000000000004004     BaseLib:Thunk16.obj
+ 0003:00000006       m16GdtrBase                0000000000004006     BaseLib:Thunk16.obj
+ 0003:00000008       mTransition                0000000000004008     BaseLib:Thunk16.obj
+ 0003:00000010       __security_cookie          0000000000004010     StackCheckLibNull:StackCheckLibNullMsvc.obj
+ 0003:00000018       gST                        0000000000004018     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0003:00000020       gImageHandle               0000000000004020     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0003:00000028       gBS                        0000000000004028     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0003:00000030       gRT                        0000000000004030     UefiRuntimeServicesTableLib:UefiRuntimeServicesTableLib.obj
+
+ entry point at        0001:00001a74
+
+ Static symbols
+
+ 0001:000000c9       rn16_ok                    00000000000010c9     BaseLib:RdRand.obj
+ 0001:000000db       rn32_ok                    00000000000010db     BaseLib:RdRand.obj
+ 0001:000000ed       rn64_ok                    00000000000010ed     BaseLib:RdRand.obj
+ 0001:0000011a       PvalidateExit              000000000000111a     BaseLib:Pvalidate.obj
+ 0001:0000015a       InternalX86DisablePaging64.0 000000000000115a     BaseLib:DisablePaging64.obj
+ 0001:00000181       mTransitionEnd             0000000000001181     BaseLib:DisablePaging64.obj
+ 0001:000001f9       TdVmCall.no_return_data    00000000000011f9     BaseLib:TdVmcall.obj
+ 0001:0000026b       TdCall.exit                000000000000126b     BaseLib:TdCall.obj
+ 0001:00000752       CetDone                    0000000000001752     BaseLib:SetJump.obj
+ 0001:0000080f       CetDone                    000000000000180f     BaseLib:LongJump.obj
+ 0001:0000089f       AsmCpuid.0                 000000000000189f     BaseLib:CpuId.obj
+ 0001:000008a4       AsmCpuid.1                 00000000000018a4     BaseLib:CpuId.obj
+ 0001:000008ab       AsmCpuid.2                 00000000000018ab     BaseLib:CpuId.obj
+ 0001:000008b4       AsmCpuid.3                 00000000000018b4     BaseLib:CpuId.obj
+ 0001:000008d5       AsmCpuidEx.0               00000000000018d5     BaseLib:CpuIdEx.obj
+ 0001:000008dc       AsmCpuidEx.1               00000000000018dc     BaseLib:CpuIdEx.obj
+ 0001:000008e3       AsmCpuidEx.2               00000000000018e3     BaseLib:CpuIdEx.obj
+ 0001:000008ec       AsmCpuidEx.3               00000000000018ec     BaseLib:CpuIdEx.obj
+ 0001:000008f0       SavedGdt                   00000000000018f0     BaseLib:Thunk16.obj
+ 0001:000008fa       _BackFromUserCode          00000000000018fa     BaseLib:Thunk16.obj
+ 0001:00000902       _BackFromUserCode.Base     0000000000001902     BaseLib:Thunk16.obj
+ 0001:00000916       _BackFromUserCode.ThunkAttrEnd 0000000000001916     BaseLib:Thunk16.obj
+ 0001:00000923       _BackFromUserCode.1        0000000000001923     BaseLib:Thunk16.obj
+ 0001:0000092e       _BackFromUserCode.2        000000000000192e     BaseLib:Thunk16.obj
+ 0001:00000964       _BackFromUserCode.SavedCr4End 0000000000001964     BaseLib:Thunk16.obj
+ 0001:00000980       _BackFromUserCode.SavedCr0End 0000000000001980     BaseLib:Thunk16.obj
+ 0001:0000098b       _BackFromUserCode.X64JmpEnd 000000000000198b     BaseLib:Thunk16.obj
+ 0001:00000996       _BackFromUserCode.SavedSpEnd 0000000000001996     BaseLib:Thunk16.obj
+ 0001:00000998       _EntryPoint                0000000000001998     BaseLib:Thunk16.obj
+ 0001:0000099e       _16Gdtr                    000000000000199e     BaseLib:Thunk16.obj
+ 0001:000009a0       _16GdtrBase                00000000000019a0     BaseLib:Thunk16.obj
+ 0001:000009a8       _16Idtr                    00000000000019a8     BaseLib:Thunk16.obj
+ 0001:000009ae       _ToUserCode                00000000000019ae     BaseLib:Thunk16.obj
+ 0001:000009d6       _ToUserCode.Base           00000000000019d6     BaseLib:Thunk16.obj
+ 0001:000009e5       _ToUserCode.RealMode       00000000000019e5     BaseLib:Thunk16.obj
+ 0001:00000a00       _NullSeg                   0000000000001a00     BaseLib:Thunk16.obj
+ 0001:00000a08       _16Code                    0000000000001a08     BaseLib:Thunk16.obj
+ 0001:00000a10       _16Data                    0000000000001a10     BaseLib:Thunk16.obj
+ 0001:00000a18       _32Data                    0000000000001a18     BaseLib:Thunk16.obj
+ 0001:00000ad4       InternalAsmThunk16.RetFromRealMode 0000000000001ad4     BaseLib:Thunk16.obj
+ 0005:00000000       $unwind$InternalAllocatePool 0000000000006000     UefiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0005:00000008       $unwind$BasePrintLibSPrintMarker 0000000000006008     BasePrintLib:PrintLibInternal.obj
+ 0005:0000002c       $unwind$BasePrintLibSPrint 000000000000602c     BasePrintLib:PrintLibInternal.obj
+ 0005:00000034       $unwind$_ModuleEntryPoint  0000000000006034     UefiApplicationEntryPoint:ApplicationEntryPoint.obj
+ 0005:0000003c       $unwind$InternalPrint      000000000000603c     UefiLib:UefiLibPrint.obj
+ 0005:0000004c       $unwind$Print              000000000000604c     UefiLib:UefiLibPrint.obj

@@ -1,0 +1,11 @@
+
+
+!IF EXIST(C:\MyOS\my_apps\apps\OUTPUT\AutoGen.c.deps)
+!INCLUDE C:\MyOS\my_apps\apps\OUTPUT\AutoGen.c.deps
+!ENDIF
+
+!IF EXIST(C:\MyOS\my_apps\apps\OUTPUT\Hello.c.deps)
+!INCLUDE C:\MyOS\my_apps\apps\OUTPUT\Hello.c.deps
+!ENDIF
+
+               

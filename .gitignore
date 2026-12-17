@@ -1,0 +1,24 @@
+# EDK II generated build output
+edk2/Build/
+edk2/Conf/
+edk2/BaseTools/Bin/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated disk images and ISOs
+*.iso
+*.img
+*.vmdk
+*.vdi
+
+# Generated EFI binaries
+*.dll
+*.obj
+*.lib
+*.pdb
+
+# Temporary files
+*.tmp
+*.log

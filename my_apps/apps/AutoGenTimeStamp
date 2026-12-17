@@ -1,0 +1,16 @@
+C:\MyOS\edk2\MdePkg\Library\BasePrintLib\BasePrintLib.inf
+C:\MyOS\edk2\MdePkg\Library\UefiDevicePathLib\UefiDevicePathLib.inf
+C:\MyOS\edk2\MdePkg\Library\UefiApplicationEntryPoint\UefiApplicationEntryPoint.inf
+C:\MyOS\edk2\MdePkg\Library\BaseDebugLibNull\BaseDebugLibNull.inf
+C:\MyOS\edk2\MdePkg\Library\UefiBootServicesTableLib\UefiBootServicesTableLib.inf
+C:\MyOS\edk2\MdePkg\Library\UefiMemoryAllocationLib\UefiMemoryAllocationLib.inf
+C:\MyOS\edk2\MdePkg\Library\RegisterFilterLibNull\RegisterFilterLibNull.inf
+C:\MyOS\edk2\MdePkg\Library\BasePcdLibNull\BasePcdLibNull.inf
+C:\MyOS\my_apps\apps\DEBUG\AutoGen.h
+C:\MyOS\edk2\MdePkg\Library\BaseLib\BaseLib.inf
+C:\MyOS\edk2\MdePkg\Library\BaseMemoryLib\BaseMemoryLib.inf
+C:\MyOS\edk2\MdePkg\Library\UefiLib\UefiLib.inf
+C:\MyOS\edk2\MdePkg\Library\UefiRuntimeServicesTableLib\UefiRuntimeServicesTableLib.inf
+C:\MyOS\my_apps\Hello.c
+C:\MyOS\edk2\MdePkg\Library\StackCheckLibNull\StackCheckLibNull.inf
+C:\MyOS\my_apps\apps.inf

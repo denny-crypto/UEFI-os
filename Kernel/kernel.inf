@@ -1,0 +1,23 @@
+
+[Defines]
+  INF_VERSION                    = 0x0001001B
+  BASE_NAME                      = MyOSKernel
+  FILE_GUID                      = 9D2E4A61-7B3C-4F85-A012-6E8C9D3B5170
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 0.2
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  kernel.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiLib
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+
+[Protocols]
+  gEfiLoadedImageProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
